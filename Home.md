@@ -8,3 +8,6 @@ user: getsitecontrol
 for password ask @smant
 
 https://profiles.wordpress.org/getsitecontrol/
+
+Как работает readme.txt
+https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/
